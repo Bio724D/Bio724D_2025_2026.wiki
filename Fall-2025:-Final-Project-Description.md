@@ -1,4 +1,4 @@
-## BIO 724D Final Project Rubric, Fall 2024
+## BIO 724D Final Project Rubric, Fall 2025
 
 ### Key Dates
 

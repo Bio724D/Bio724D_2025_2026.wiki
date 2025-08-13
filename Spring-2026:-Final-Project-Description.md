@@ -1,4 +1,4 @@
-# Bio 724 Final Projects, Spring 2025
+# Bio 724 Final Projects, Spring 2026
 
 **Goal:**  For your final projects in Bio 724, we want to encourage you to think both broadly and concretely about the computational and data analytical challenges you will face as you undertake your dissertation research. You will design and propose a data analysis workflow to solve a complex problem related to your research interests.  We will not ask you to implement this workflow, but you will have ample opportunity to get feedback from both the instructors and your fellow students, to iterate on the design and details of your workflow, and to explain and defend your final workflow to the rest of the class.
 
