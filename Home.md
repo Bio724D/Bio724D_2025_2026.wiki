@@ -1,4 +1,4 @@
-# Course website for Biology 724D: Foundations of Data Science for Biologists (2024-2025 AY)
+# Course website for Biology 724D: Foundations of Data Science for Biologists (2024-2026 AY)
 
 ## Course information
 
@@ -15,18 +15,18 @@
 
 The course has two **required** meeting times each week:
 
-* Tue 3:05pm - 5:35pm in FFSC 2237 -- Lecture and hands-on
+* Tue 3:05pm - 5:35pm in FFSC 4233 -- Lecture and hands-on
 * Thurs 12:00 - 1:00pm in BioSci 144 -- Brown bag lunch discussion
 
 
 ## Schedule
 
-See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724_schedule_2024_2025.md).
+See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724_schedule_2025_2026.md).
 
 ## Class session materials
 
 
-### Fall 2024
+### Fall 2025
 
 * [[Class Session 00: Prior to the first class session]]
 * [[Class Session 01: Course Overview and Getting Started with R]]
@@ -52,7 +52,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 
 #### Final Project: Fall 2024
 * [[Fall 2024: Final Project Description]]
-
+<!-- 
 ### Spring 2025
 
 * [[Spring semester intro: Spring semester introduction, mechanics, Unix overview]]
@@ -77,43 +77,5 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 
 #### Final Project: Spring 2025
 * [[Spring 2025: Final Project Description]]
-  * [[Example final projects]]
+  * [[Example final projects]] -->
 
-<!--
-* [[Class Session 06: Advanced data wrangling]]
-* [[Class Session 02: Data import, data types, and data structures in R]]
-* [[Class Session 04: Introduction to ggplot2]]
-* [[Class Session 03: Introduction to the Tidyverse]]
-
-* [[Class Session 04: Introduction to ggplot2]]
-* [[Class Session 05: Data wrangling II -- advanced]]
-* [[Class Session 06: Functions and control flow]]
-* [[Class Session 21: Version control with git]]
-* [[Class Session 07: In class data wrangling project]]
-* [[Class Session 18: Introduction to SQL]]
-* [[Class Session 19: More on SQL]]
-
-
-#### Spring 2025
-
-* [[Class Session 08: Introduction to Unix]]
-* [[Class Session 09: Working with files and text in Unix]]
-* [[Class Session 10: Regular expressions, Grep, and useful pipelines]]
-* [[Awk]]
-* [[Class Session 11: Bash scripts]]
-
-* [[Class Session 12: Introduction to Python]]
-
-* [[Class Session 14: Control flow and functions in Python]]
-* [[Class Session 15: Numpy and Matplotlib]]
-* [[Class Session 16: Pandas]]
-* [[Class Session 17: More Pandas and Seaborn]]
-
-
-
-##### Final Project
-* [[Spring 2025: Final Project Description]]
-   * Mar 31 -- One page document on parts 1-3 due
-   * Apr 22 -- Full project document due
-
--->
