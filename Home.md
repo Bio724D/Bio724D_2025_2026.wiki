@@ -40,9 +40,10 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 * [[Class Session 08: String functions and regular expressions in R]]
 * [[Class Session 09: Control flow and functions in R]]
 * [[Class Session 10: Advanced control flow and functions in R]]
-* [[Class Session 11: Introduction to SQL]]
-* [[Class Session 12: More SQL]]
-* [[Class Session 13: Time and Space in R]] 
+* [[Class Session 11: Time and Space in R]] 
+* [[Class Session 12: Introduction to SQL]]
+* [[Class Session 13: More SQL]]
+
 
 
 
