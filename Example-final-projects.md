@@ -17,6 +17,6 @@ Hannah writes:
 
 Kayla prepared her final project in the form of a Word document and accompanying slides (in Spring 2024 students gave in class presentations). 
 
-* [Kayla's Final Project Document](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/final_project_examples/ktw31-BIO_724_Final_Project_Part_2-Spring_2024.pdf)
-* [Kayla's Final Project Slides](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/final_project_examples/Kayla%20Wilhoit%20-%20BIO724%20Final%20Project%20Presentation.pdf)
+* [Kayla's Final Project Document](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/final_project_examples/ktw31-BIO_724_Final_Project_Part_2-Spring_2024.pdf)
+* [Kayla's Final Project Slides](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/final_project_examples/Kayla%20Wilhoit%20-%20BIO724%20Final%20Project%20Presentation.pdf)
 

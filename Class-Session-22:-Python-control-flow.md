@@ -7,14 +7,14 @@
 
 ## Slides and other materials
 
-* [Slides: Python control flow](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/22_Py_flow%26fns.pdf)
-* [Class 22: Practice Notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/22_py_FF.ipynb)
-   * [Class 22: Practice Notebook Complete](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/22_py_FF_complete.ipynb)
+* [Slides: Python control flow](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/22_Py_flow%26fns.pdf)
+* [Class 22: Practice Notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/22_py_FF.ipynb)
+   * [Class 22: Practice Notebook Complete](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/22_py_FF_complete.ipynb)
    * Data for above
-     * [short.fasta](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/short.fasta)
-     * [LatCha_protein.fasta](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/LatCha_protein.fasta)
-* [Class 22: Iterators Practice Template](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/22_iterators_plus_empty.ipynb)
-   * [Class 22: Iterators Practice Complete](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/22_iterators_plus.ipynb)
+     * [short.fasta](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/short.fasta)
+     * [LatCha_protein.fasta](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/LatCha_protein.fasta)
+* [Class 22: Iterators Practice Template](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/22_iterators_plus_empty.ipynb)
+   * [Class 22: Iterators Practice Complete](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/22_iterators_plus.ipynb)
 
 ## Readings
 
@@ -25,5 +25,5 @@
 
 ## Problem Set
 
-* [Problem Set 22](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/docs/problem_set_22.ipynb), due 24 Mar 2025
+* [Problem Set 22](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/problem_set_22.ipynb), due 24 Mar 2025
   * Submit your Jupyter notebook on Canvas (`.ipynb`)

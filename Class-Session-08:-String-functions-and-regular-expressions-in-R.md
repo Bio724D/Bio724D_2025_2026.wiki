@@ -8,19 +8,19 @@
 
 ## Slides and class notes
 
-* [String basics](https://bio724d.github.io/Bio724D_2024_2025/08_string_basics.html)
+* [String basics](https://bio724d.github.io/Bio724D_2025_2026/08_string_basics.html)
 
-* [Regex basics -- completed version](https://bio724d.github.io/Bio724D_2024_2025/regex_complete.html)
+* [Regex basics -- completed version](https://bio724d.github.io/Bio724D_2025_2026/regex_complete.html)
 
 * [stringr cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/strings.pdf)
 
 ## Data
 
-* [cat_in_hat_excerpt.txt](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/cat_in_hat_excerpt.txt)
+* [cat_in_hat_excerpt.txt](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/cat_in_hat_excerpt.txt)
 
-* [Passenger pigeon, mitochondrial genome](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/EctMig_mt.fasta)
+* [Passenger pigeon, mitochondrial genome](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/EctMig_mt.fasta)
 
-* [Coelacanth proteins](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/LatCha_protein.fasta)
+* [Coelacanth proteins](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/LatCha_protein.fasta)
 
 
 ## Readings
@@ -39,8 +39,8 @@
 
 ## Problem Set
 
-* [Problem Set 08](https://bio724d.github.io/Bio724D_2024_2025/problem_set_08.html), **due 29 October 2024**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 08](https://bio724d.github.io/Bio724D_2025_2026/problem_set_08.html), **due 29 October 2024**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 
 * Read [The Jabberwocky](https://www.poetryfoundation.org/poems/42916/jabberwocky) by Lewis Carroll. We encourage you to read it aloud.
 

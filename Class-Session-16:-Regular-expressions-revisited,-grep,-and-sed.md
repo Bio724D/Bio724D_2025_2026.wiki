@@ -8,18 +8,18 @@
 
 ## Slides and other materials
 
-* [Unix cheatsheet, part III](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_cheatsheet_03.md)
+* [Unix cheatsheet, part III](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_cheatsheet_03.md)
 
-* [Regex review and encodings](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/16_Unix_text.pdf)
+* [Regex review and encodings](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/16_Unix_text.pdf)
 
-* [Introduction to sed](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_sed.md)
+* [Introduction to sed](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_sed.md)
 
-* [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_kernighan_awk_overview.txt)
+* [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_kernighan_awk_overview.txt)
 
 ## Data
 
-* [IOC_14.2.csv](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/IOC_14.2.csv)
-* [An excerpt of "Goodnight Moon" by Margaret Wise Brown](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/goodnight_moon_excerpt.txt)
+* [IOC_14.2.csv](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/IOC_14.2.csv)
+* [An excerpt of "Goodnight Moon" by Margaret Wise Brown](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/goodnight_moon_excerpt.txt)
 
 
 
@@ -34,7 +34,7 @@
 
 ## Problem Set
 
-* [Problem Set 16](https://bio724d.github.io/Bio724D_2024_2025/problem_set_16.html), **due 03 February 2025**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 16](https://bio724d.github.io/Bio724D_2025_2026/problem_set_16.html), **due 03 February 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 
 

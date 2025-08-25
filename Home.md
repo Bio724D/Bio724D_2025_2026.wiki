@@ -31,7 +31,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 * [[Class Session 00: Prior to the first class session]]
 * [[Class Session 01: Course Overview and Getting Started with R]]
   * [[Lunch Session 01: Github notes]]
-* [[Class Session 02: Data import, data frame basics, and data types in R]]
+<!-- * [[Class Session 02: Data import, data frame basics, and data types in R]]
 * [[Class Session 03: Introduction to ggplot2 and data visualization best practices]]
 * [[Class Session 04: Indexing, filtering, grouping, and summarizing]]
 * [[Class Session 05: Data wrangling]]
@@ -42,19 +42,19 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 * [[Class Session 10: Advanced control flow and functions in R]]
 * [[Class Session 11: Time and Space in R]] 
 * [[Class Session 12: Introduction to SQL]]
-* [[Class Session 13: More SQL]]
+* [[Class Session 13: More SQL]] -->
 
 
 
 
-#### Final Project: Fall 2025
-* [[Fall 2025: Final Project Description]]
+<!-- #### Final Project: Fall 2025
+* [[Fall 2025: Final Project Description]] -->
 <!-- 
 ### Spring 2025
 
 * [[Spring semester intro: Spring semester introduction, mechanics, Unix overview]]
 * [[Class Session 14: Getting started with Unix]]
-   * [Setting up Visual Studio Code to work with your Duke VM](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/practical-tutorials/remote-development-vscode.md)
+   * [Setting up Visual Studio Code to work with your Duke VM](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/practical-tutorials/remote-development-vscode.md)
 * [[Class Session 15: Data wrangling with core Unix tools]]
 * [[Class Session 16: Regular expressions revisited, grep, and sed]]
    * [[Program and environment management using apt and conda]]

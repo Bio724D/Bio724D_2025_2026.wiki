@@ -10,21 +10,21 @@
 
 ## Slides and other materials
 
-* [Unix data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/class_notes/unix_data_wrangling_partI.txt)
+* [Unix data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/class_notes/unix_data_wrangling_partI.txt)
 
-   * [Filled out version of data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/class_notes/unix_data_wrangling_partI_filled.txt)
+   * [Filled out version of data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/class_notes/unix_data_wrangling_partI_filled.txt)
 
-* [Unix data wrangling, part II](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/class_notes/unix_data_wrangling_partII.txt)
+* [Unix data wrangling, part II](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/class_notes/unix_data_wrangling_partII.txt)
 
-   * [Filled out version of data wrangling, part II](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/class_notes/unix_data_wrangling_partII_filled.txt)
+   * [Filled out version of data wrangling, part II](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/class_notes/unix_data_wrangling_partII_filled.txt)
 
-* [Unix cheatsheet, part II](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_cheatsheet_02.md)
+* [Unix cheatsheet, part II](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_cheatsheet_02.md)
 
 ## Data
 
-* [IOC_14.2.csv](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/IOC_14.2.csv)
+* [IOC_14.2.csv](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/IOC_14.2.csv)
 
-* [saccharomyces_cerevisiae_R64-5-1_20240529.gff.gz](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/saccharomyces_cerevisiae_R64-5-1_20240529.gff.gz) -- The current release of the reference budding yeast (Saccharomyces cerevisiae) genome annotation in GFF format from [SGD](https://yeastgenome.org/).
+* [saccharomyces_cerevisiae_R64-5-1_20240529.gff.gz](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/saccharomyces_cerevisiae_R64-5-1_20240529.gff.gz) -- The current release of the reference budding yeast (Saccharomyces cerevisiae) genome annotation in GFF format from [SGD](https://yeastgenome.org/).
 
    * [GFF3 format specification](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
 
@@ -45,7 +45,7 @@
 
 ## Problem Set
 
-* [Problem Set 15](https://bio724d.github.io/Bio724D_2024_2025/problem_set_15.html), **due 27 January 2025**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 15](https://bio724d.github.io/Bio724D_2025_2026/problem_set_15.html), **due 27 January 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 
 

@@ -8,23 +8,23 @@
 
 ## Slides and class notes
 
-* [Control flow and functions, overview](https://bio724d.github.io/Bio724D_2024_2025/09_flow_and_functions_complete.html)
+* [Control flow and functions, overview](https://bio724d.github.io/Bio724D_2025_2026/09_flow_and_functions_complete.html)
 
-* [Control flow and functions, example application](https://bio724d.github.io/Bio724D_2024_2025/09_application_of_controlflow_and_functions.html)
+* [Control flow and functions, example application](https://bio724d.github.io/Bio724D_2025_2026/09_application_of_controlflow_and_functions.html)
 
 
 
 ## Data
 
-* [Jabberwocky](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/Lewis_Carroll-Jabberwocky.txt) -- A poem by Lewis Carroll.
+* [Jabberwocky](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/Lewis_Carroll-Jabberwocky.txt) -- A poem by Lewis Carroll.
 
-* [The Stranger](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/Gabriela-Mistral_The-Stranger.txt) -- A poem by Gabriela Mistral.
+* [The Stranger](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/Gabriela-Mistral_The-Stranger.txt) -- A poem by Gabriela Mistral.
 
-* [weather data 1](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/2024-MAR-week-1.txt)
+* [weather data 1](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/2024-MAR-week-1.txt)
 
-* [weather data 2](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/2024-MAR-week-2.txt)
+* [weather data 2](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/2024-MAR-week-2.txt)
 
-* [weather data 3](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/2024-MAR-week-3.txt)
+* [weather data 3](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/2024-MAR-week-3.txt)
 
 
 ## Readings
@@ -39,7 +39,7 @@
 
 ## Problem Set
 
-* [Problem Set 09](https://bio724d.github.io/Bio724D_2024_2025/problem_set_09.html), **due 04 November 2024**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 09](https://bio724d.github.io/Bio724D_2025_2026/problem_set_09.html), **due 04 November 2024**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 
 

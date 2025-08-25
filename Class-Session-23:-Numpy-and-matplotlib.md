@@ -7,9 +7,9 @@
 
 ## Slides and other materials
 
-* [Notebook for NumPy practice](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/23_py_numpy_practice.ipynb)
-* [Completed notebook for NumPy](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/23_py_numpy_complete.ipynb)
-* [Working with image data in Python](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/image_analysis_example.ipynb)
+* [Notebook for NumPy practice](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/23_py_numpy_practice.ipynb)
+* [Completed notebook for NumPy](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/23_py_numpy_complete.ipynb)
+* [Working with image data in Python](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/image_analysis_example.ipynb)
 
 
 ## Data and packages used in examples
@@ -19,10 +19,10 @@
 
 * Images
 
-  * [chesterdog.jpg](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/chesterdog.jpg) -- a good boy.
-  * [yeast_colonies.jpg](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/yeast_colonies.jpg) -- scanned images of yeast colonies.
-  * [example-easy-plate.jpg](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/example-easy-plate.jpg) -- a scanned images of yeast colonies in a 12 x 8 grid. Well behaved colony images, easy to segment.
-  * [example-mixed-plate.jpg](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/example-mixed-plate.jpg) -- a scanned images of yeast colonies in a 12 x 8 grid. A mix of easy and hard to segment colonies.
+  * [chesterdog.jpg](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/chesterdog.jpg) -- a good boy.
+  * [yeast_colonies.jpg](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/yeast_colonies.jpg) -- scanned images of yeast colonies.
+  * [example-easy-plate.jpg](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/example-easy-plate.jpg) -- a scanned images of yeast colonies in a 12 x 8 grid. Well behaved colony images, easy to segment.
+  * [example-mixed-plate.jpg](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/example-mixed-plate.jpg) -- a scanned images of yeast colonies in a 12 x 8 grid. A mix of easy and hard to segment colonies.
 
 ## Readings
 
@@ -36,5 +36,5 @@
 
 ## Problem Set
 
-* [Problem Set 23](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/docs/problem_set_23.ipynb), due 31 March 2025
+* [Problem Set 23](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/problem_set_23.ipynb), due 31 March 2025
   * Submit your Jupyter notebook via your Github repo (`.ipynb`)

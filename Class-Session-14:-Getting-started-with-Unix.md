@@ -13,15 +13,15 @@
 
 ## Slides and other materials
 
-* [Connecting to your VM using SSH](https://bio724d.github.io/Bio724D_2024_2025/duke-vm-tutorial.html#connecting-to-your-vm-via-ssh)
+* [Connecting to your VM using SSH](https://bio724d.github.io/Bio724D_2025_2026/duke-vm-tutorial.html#connecting-to-your-vm-via-ssh)
 
-* [Connecting to your VM using Cyberduck](https://bio724d.github.io/Bio724D_2024_2025/duke-vm-tutorial.html#connecting-to-your-vm-via-cyberduck)
+* [Connecting to your VM using Cyberduck](https://bio724d.github.io/Bio724D_2025_2026/duke-vm-tutorial.html#connecting-to-your-vm-via-cyberduck)
 
-* [Unix cheatsheet, part I](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_cheatsheet_01.md)
+* [Unix cheatsheet, part I](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_cheatsheet_01.md)
 
 ## Data
 
-* [example_directory.tar.gz](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/example_directory.tar.gz)
+* [example_directory.tar.gz](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/example_directory.tar.gz)
 
 
 
@@ -35,7 +35,7 @@
 
 ## Problem Set
 
-* [Problem Set 14](https://bio724d.github.io/Bio724D_2024_2025/problem_set_14.html), **due 20 January 2025**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 14](https://bio724d.github.io/Bio724D_2025_2026/problem_set_14.html), **due 20 January 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 
 

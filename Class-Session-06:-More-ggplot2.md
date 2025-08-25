@@ -6,8 +6,8 @@
 
 ## Slides and class notes
 
-* [Slides: bad graphs](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/slides/06_bad_graphs.pdf)
-* [Notes: More ggplot2](https://bio724d.github.io/Bio724D_2024_2025/06_more_ggplot2.html)
+* [Slides: bad graphs](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/06_bad_graphs.pdf)
+* [Notes: More ggplot2](https://bio724d.github.io/Bio724D_2025_2026/06_more_ggplot2.html)
 
 
 ## Data and packages used in class
@@ -27,12 +27,12 @@
 
 
 * Spellman 1998 yeast gene expression data
-  * [spellman-long.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/spellman-long.csv)
-  * [spellman-cell-cycle-list.txt](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/spellman-cell-cycle-list.txt)
+  * [spellman-long.csv](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/spellman-long.csv)
+  * [spellman-cell-cycle-list.txt](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/spellman-cell-cycle-list.txt)
   
 
 * Microbescope data
-  * [microbescope_clean.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/microbescope_clean.csv)
+  * [microbescope_clean.csv](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/microbescope_clean.csv)
 
 
 
@@ -43,5 +43,5 @@
 
 ## Problem Set
 
-* [Problem Set 06](https://bio724d.github.io/Bio724D_2024_2025/problem_set_06.html), **due 07 October 2024**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 06](https://bio724d.github.io/Bio724D_2025_2026/problem_set_06.html), **due 07 October 2024**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).

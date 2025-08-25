@@ -7,16 +7,16 @@
 ## Slides and Class notes
 
 
-* [Indexing and filtering slides](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/04_index%26filter.pdf)
+* [Indexing and filtering slides](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/04_index%26filter.pdf)
 
-   * [Quarto template for indexing and filtering notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/04_index&filter_template.qmd)
+   * [Quarto template for indexing and filtering notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/04_index&filter_template.qmd)
 
-   * [Quarto completed workbook for indexing and filtering notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/04_index_filter_complete.qmd)
+   * [Quarto completed workbook for indexing and filtering notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/04_index_filter_complete.qmd)
 
 
-* [Grouping and summarizing notes](https://bio724d.github.io/Bio724D_2024_2025/grouping_summarizing.html)
+* [Grouping and summarizing notes](https://bio724d.github.io/Bio724D_2025_2026/grouping_summarizing.html)
 
-   * [Quarto document for grouping and summarizing notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/04_grouping_summarizing/grouping_summarizing.qmd)
+   * [Quarto document for grouping and summarizing notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/04_grouping_summarizing/grouping_summarizing.qmd)
 
 
 
@@ -28,8 +28,8 @@
 
 ## Data for class sessions
 
-* [`penguins.csv`](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/penguins.csv)
-* [seg_strain_table.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/seg_strain_table.csv) -- Data on yeast colony morphology, genotypes, and gene expression from Granek et al. 2013
+* [`penguins.csv`](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/penguins.csv)
+* [seg_strain_table.csv](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/seg_strain_table.csv) -- Data on yeast colony morphology, genotypes, and gene expression from Granek et al. 2013
 
 
 
@@ -42,5 +42,5 @@
 
 ## Problem Set
 
-* [Problem Set 04](https://bio724d.github.io/Bio724D_2024_2025/problem_set_04.html), **due 24 September 2024**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 04](https://bio724d.github.io/Bio724D_2025_2026/problem_set_04.html), **due 24 September 2024**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).

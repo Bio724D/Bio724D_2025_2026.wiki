@@ -9,20 +9,20 @@
 ## Slides and other materials
 
 * Date-Time
-    * [Slides: Date-Time](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/13_datetime.pdf)
-    * [Class Notes: Date-Time](https://bio724d.github.io/Bio724D_2024_2025/13_datetime_complete.html)
-       * [Quarto document for the Date-Tim class notes](https://bio724d.github.io/Bio724D_2024_2025/13_datetime_complete.qmd)
+    * [Slides: Date-Time](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_datetime.pdf)
+    * [Class Notes: Date-Time](https://bio724d.github.io/Bio724D_2025_2026/13_datetime_complete.html)
+       * [Quarto document for the Date-Tim class notes](https://bio724d.github.io/Bio724D_2025_2026/13_datetime_complete.qmd)
 
 * Maps
-    * [Slides: Maps](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/13_mapping.pdf)
-    * [Class Notes: Maps](https://bio724d.github.io/Bio724D_2024_2025/13_making_maps.html)
-        * [Quarto document for making maps in R](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/13_slides_mapplotting/map_plotting_notes.qmd)
+    * [Slides: Maps](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_mapping.pdf)
+    * [Class Notes: Maps](https://bio724d.github.io/Bio724D_2025_2026/13_making_maps.html)
+        * [Quarto document for making maps in R](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/13_slides_mapplotting/map_plotting_notes.qmd)
 
 
 ## Data used in notebooks
 
   * Mapping shape files -- [1:10m Country, State, and County Boundaries from Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
-  * [nc_snouter_sites.tsv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/nc_snouter_sites.tsv) -- A TSV file of North Carolina Blue [Snouter](https://find.library.duke.edu/catalog/DUKE002166756) citing locations.
+  * [nc_snouter_sites.tsv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/nc_snouter_sites.tsv) -- A TSV file of North Carolina Blue [Snouter](https://find.library.duke.edu/catalog/DUKE002166756) citing locations.
    
 
 ## Readings and videos

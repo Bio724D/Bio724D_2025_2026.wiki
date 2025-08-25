@@ -6,22 +6,22 @@
 
 ## Slides and Class Notes
 
-* [Quarto template for data import and data frame manipulation](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/import_basic_dplyr_template.qmd)
+* [Quarto template for data import and data frame manipulation](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/import_basic_dplyr_template.qmd)
 
-  * [Filled out Quarto document on data import and dplyr basics](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/class_notes/import_basic_dplyr_complete.qmd)
+  * [Filled out Quarto document on data import and dplyr basics](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/class_notes/import_basic_dplyr_complete.qmd)
   
-* [Quarto template for data types and data structures](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/02_datatypes_template.qmd)
+* [Quarto template for data types and data structures](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/02_datatypes_template.qmd)
 
-  * [Filled out Quarto document on data types and data structures](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/class_notes/02_datatypes_complete.qmd)
+  * [Filled out Quarto document on data types and data structures](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/class_notes/02_datatypes_complete.qmd)
 
-* [Slides: Data types in R](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/slides/02_datatypes.pdf)
+* [Slides: Data types in R](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/02_datatypes.pdf)
 
 ## Data used in class
 
-* [`penguins.csv`](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/penguins.csv)
-* [`spellman-1998-expression.tsv`](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/spellman-1998-expression.tsv)
-* [`cryptococcus_tecan_run.txt`](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/cryptococcus_tecan_run.txt)
-* [`Nagalakshmi_et_al_2008_TableS2.xls`](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/Nagalakshmi_et_al_2008_TableS2.xls)
+* [`penguins.csv`](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/penguins.csv)
+* [`spellman-1998-expression.tsv`](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/spellman-1998-expression.tsv)
+* [`cryptococcus_tecan_run.txt`](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/cryptococcus_tecan_run.txt)
+* [`Nagalakshmi_et_al_2008_TableS2.xls`](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/Nagalakshmi_et_al_2008_TableS2.xls)
 
 
 ## Reading and video assignments
@@ -36,6 +36,6 @@
 
 ## Problem set
 
-* [Problem Set 02](https://bio724d.github.io/Bio724D_2024_2025/problem_set_02.html), **due 09 September 2024**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 02](https://bio724d.github.io/Bio724D_2025_2026/problem_set_02.html), **due 09 September 2024**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 

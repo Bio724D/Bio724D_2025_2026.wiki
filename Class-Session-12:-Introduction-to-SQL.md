@@ -22,23 +22,23 @@
 ## Slides and other materials
 
 
-* [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2024_2025/blob/f1622ca39db45a79cb3f38240e3a5f6ab07095d0/slides/11_sql_1.pdf)
+* [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/f1622ca39db45a79cb3f38240e3a5f6ab07095d0/slides/11_sql_1.pdf)
 
-* [Class Notes: Introduction to SQL](https://bio724d.github.io/Bio724D_2024_2025/11_SQL_01_complete.html)
-  * [Quarto document for the class notes above](https://bio724d.github.io/Bio724D_2024_2025/11_SQL_01_complete.qmd)
+* [Class Notes: Introduction to SQL](https://bio724d.github.io/Bio724D_2025_2026/11_SQL_01_complete.html)
+  * [Quarto document for the class notes above](https://bio724d.github.io/Bio724D_2025_2026/11_SQL_01_complete.qmd)
 
 
 
 
  * Data used in notebook
    
-   * [s_observations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_observations.csv)
-   * [s_orders.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_orders.csv)
-   * [s_families.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_families.csv)
-   * [s_genera.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_genera.csv)
-   * [s_species.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_species.csv)
-   * [s_locations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_locations.csv)
-   * [s_trips.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_trips.csv)
+   * [s_observations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_observations.csv)
+   * [s_orders.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_orders.csv)
+   * [s_families.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_families.csv)
+   * [s_genera.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_genera.csv)
+   * [s_species.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_species.csv)
+   * [s_locations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_locations.csv)
+   * [s_trips.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_trips.csv)
 
 ## Readings and videos
 
@@ -48,8 +48,8 @@
 
 ## Problem Set
 
-* [Problem Set 11](https://bio724d.github.io/Bio724D_2024_2025/problem_set_11.html), **due 18 November 2024**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 11](https://bio724d.github.io/Bio724D_2025_2026/problem_set_11.html), **due 18 November 2024**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 
 
 

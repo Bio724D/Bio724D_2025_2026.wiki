@@ -5,8 +5,8 @@
 
 ## Slides and other materials
 
-* [Slides: Unix scripting with Bash](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/18_Unix_scripting.pdf)
-* [Slides: Bash Examples](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/bash_examples/slides-bash_examples.pdf)
+* [Slides: Unix scripting with Bash](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/18_Unix_scripting.pdf)
+* [Slides: Bash Examples](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/bash_examples/slides-bash_examples.pdf)
 
 * RefSeq URLs for in class examples:
 
@@ -17,10 +17,10 @@
 
 * Class Notes
 
-  * [The `PATH` variable in Unix](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_paths.md)
-  * [Bash startup files](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_bash_startup.md)
-  * [Bash syntax](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_bash_syntax.md)
-  * [Bash scripts: different levels of complexity](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_bash_scripts.md)
+  * [The `PATH` variable in Unix](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_paths.md)
+  * [Bash startup files](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_bash_startup.md)
+  * [Bash syntax](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_bash_syntax.md)
+  * [Bash scripts: different levels of complexity](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_bash_scripts.md)
 
 
 
@@ -34,7 +34,7 @@
 
 ## Problem Set
 
-* [Problem Set 18](https://bio724d.github.io/Bio724D_2024_2025/problem_set_18.html), **due 17 February 2025**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 18](https://bio724d.github.io/Bio724D_2025_2026/problem_set_18.html), **due 17 February 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 
 

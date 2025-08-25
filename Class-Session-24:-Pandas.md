@@ -7,15 +7,15 @@
 
 ## Slides and other materials
 
-* [Updated! Notebook for Pandas practice](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/24_py_pandas_complete_2.ipynb)
-* [Pandas example application: Image analysis](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/pandas_image_analysis-titancell.ipynb)
+* [Updated! Notebook for Pandas practice](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/24_py_pandas_complete_2.ipynb)
+* [Pandas example application: Image analysis](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/pandas_image_analysis-titancell.ipynb)
 
 
 
 ## Data and packages used in examples
 
-* [countries.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/countries.csv)
-* [titan_cell_expt_images.zip](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/titan_cell_expt_images.zip)
+* [countries.csv](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/countries.csv)
+* [titan_cell_expt_images.zip](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/titan_cell_expt_images.zip)
 * Packages
   * [scikit-image](https://scikit-image.org/)
   * [seaborn](https://seaborn.pydata.org/index.html)
@@ -39,6 +39,6 @@
 
 * None!
 
-<!-- * [Problem Set 24](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/docs/problem_set_24.ipynb), due 07 April 2025
+<!-- * [Problem Set 24](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/problem_set_24.ipynb), due 07 April 2025
   * Submit your Jupyter notebook via your Github repo (`.ipynb`)
 -->

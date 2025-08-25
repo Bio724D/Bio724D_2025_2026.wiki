@@ -8,9 +8,9 @@
 
 ## Slides and class notes
 
-* [Advanced control flow and functions, part 1](https://bio724d.github.io/Bio724D_2024_2025/10_adv_flo&func.html)
+* [Advanced control flow and functions, part 1](https://bio724d.github.io/Bio724D_2025_2026/10_adv_flo&func.html)
 
-* [Advanced control flow and functions, part 2](https://bio724d.github.io/Bio724D_2024_2025/10_advanced_func_flow_part2.html)
+* [Advanced control flow and functions, part 2](https://bio724d.github.io/Bio724D_2025_2026/10_advanced_func_flow_part2.html)
 
 
 ## Data
@@ -27,7 +27,7 @@
 
 ## Problem Set
 
-* [Problem Set 10](https://bio724d.github.io/Bio724D_2024_2025/problem_set_10.html), **due 11 November 2024**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 10](https://bio724d.github.io/Bio724D_2025_2026/problem_set_10.html), **due 11 November 2024**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 
 
