@@ -14,10 +14,11 @@
 
 2. Read "Chapter 01: Getting started with R and RStudio" in [An Introduction to R](https://intro2r.com/chap1.html)
 
-3. Watch these the following videos by Barton Poulson [R for Data Science](https://www.linkedin.com/learning/learning-r-18748884/r-for-data-science) video series hosted on Linked-In Learning (note: you will need your Duke NetID to get access to these materials):
+3. Watch these the following videos by Greg Martin on YouTube in his series ["RProgramming101"](https://www.youtube.com/@RProgramming101/videos)
 
-    * 1. What is R
-    * 2. Getting Started -- focus on the first 4 sections.
+    * [Why Use R?](https://www.youtube.com/watch?v=9kYUGMg_14s)
+    * [How to Install R and RStudio](https://www.youtube.com/watch?v=orjLGFmx6l4)
+    * [RStudio for Beginners](https://www.youtube.com/watch?v=Kgwfuycn9_I)
 
 4. If you are unfamiliar with the concept of file paths and how to write textual representations of them, review this brief set of [slides on filesystems](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/slides_filesystems.pdf)
 
