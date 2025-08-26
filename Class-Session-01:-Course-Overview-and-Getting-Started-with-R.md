@@ -13,7 +13,7 @@
   
    <!-- * [Filled out Quarto notebook for Tidyverse Whirlwind Tour](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/quarto_tidyverse_tour_complete.qmd) -->
 
-* [Collaborative Notes Document](https://hackmd.io/@AABCDP/ByOKu79Fxg)
+* [Collaborative Notes Document](https://hackmd.io/5lOEmRJ7TfCs-ayqxKuYLg?view)
 
 ## Data used in class
 
