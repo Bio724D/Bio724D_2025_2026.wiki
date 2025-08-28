@@ -8,7 +8,7 @@
 * [[Grading]]
 * [[Expectations and Policies]]
 * [[Getting Help]]
-
+* [[Example Page]]
 
 
 ## Weekly Meeting Times
