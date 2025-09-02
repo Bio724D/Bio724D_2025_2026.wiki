@@ -20,6 +20,10 @@
 
    * [Rendered template for data import and data frame manipulation](https://bio724d.github.io/Bio724D_2025_2026/import_basic_dplyr_template.html)
 
+   * [Documentation: readr](https://readr.tidyverse.org/)
+
+   * [Cheatsheet: dplyr](https://dplyr.tidyverse.org/articles/dplyr.html)
+
 <!--  * [Filled out Quarto document on data import and dplyr basics](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/class_notes/import_basic_dplyr_complete.qmd) -->
 
  * [In-Class Live Notes Document](https://hackmd.io/aqBtwIv2SHyXc-CY6YUlQg?view)
