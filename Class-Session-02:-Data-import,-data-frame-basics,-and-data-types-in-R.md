@@ -20,7 +20,7 @@
 
 <!--  * [Filled out Quarto document on data import and dplyr basics](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/class_notes/import_basic_dplyr_complete.qmd) -->
 
-<!--  * [In-Class Live Notes Document](https://hackmd.io/aqBtwIv2SHyXc-CY6YUlQg?view) -->
+ * [In-Class Live Notes Document](https://hackmd.io/aqBtwIv2SHyXc-CY6YUlQg?view)
 
 
 
