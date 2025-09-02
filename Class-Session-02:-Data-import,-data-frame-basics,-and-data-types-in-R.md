@@ -7,14 +7,16 @@
 ## Slides and Class Notes
 
 
+* [Slides: Data types in R](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/02_datatypes.pdf)
   
 * [Quarto template for data types and data structures](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/02_datatypes_template.qmd)
 
 <!--   * [Filled out Quarto document on data types and data structures](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/class_notes/02_datatypes_complete.qmd) -->
 
-* [Slides: Data types in R](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/02_datatypes.pdf)
 
 * [Quarto template for data import and data frame manipulation](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/import_basic_dplyr_template.qmd)
+
+   * [Rendered template for data import and data frame manipulation](https://bio724d.github.io/Bio724D_2025_2026/import_basic_dplyr_template.html)
 
 <!--  * [Filled out Quarto document on data import and dplyr basics](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/class_notes/import_basic_dplyr_complete.qmd) -->
 
