@@ -12,7 +12,7 @@
 
 * [Quarto template for ggplot2 introduction](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/03_ggplot2_template.qmd)
 
-   * [Filled out class notes on ggplot2](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/03_ggplot2_complete.qmd)
+   <!--* [Filled out class notes on ggplot2](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/03_ggplot2_complete.qmd)-->
 
 
 ## Packages to install
@@ -25,11 +25,7 @@
 
 
 ## Data for class sessions
-
-* [nytimes-covid-data-us-states_2022-02.csv](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/nytimes-covid-data-us-states_2022-02.csv) -- Data on COVID cases and deaths, by state, from 2020 to 2022, compiled by the NY Times.
-
-
-
+palmerpenguins dataset
 
 ## Readings
 
@@ -46,5 +42,5 @@
 
 ## Problem Set
 
-* [Problem Set 03](https://bio724d.github.io/Bio724D_2025_2026/problem_set_03.html), **due 16 September 2024**
+* [Problem Set 03](https://bio724d.github.io/Bio724D_2025_2026/problem_set_03.html), **due 14 September 2025**
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
