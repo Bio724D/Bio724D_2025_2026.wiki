@@ -8,11 +8,11 @@
 
 
 
-* [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/03_ggplot2.pdf)
+* [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/03_ggplot2_kw.pdf)
 
-* [Quarto template for ggplot2 introduction](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/03_ggplot2_template.qmd)
+* [Quarto template for ggplot2 introduction](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/03_ggplot2_kw_template.qmd)
 
-   <!--* [Filled out class notes on ggplot2](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/03_ggplot2_complete.qmd)-->
+   <!--* [Filled out class notes on ggplot2](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/03_ggplot2_kw_complete.qmd)-->
 
 
 ## Packages to install
