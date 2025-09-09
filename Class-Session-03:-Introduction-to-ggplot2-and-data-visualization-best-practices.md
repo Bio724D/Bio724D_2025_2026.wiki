@@ -14,6 +14,8 @@
 
    <!--* [Filled out class notes on ggplot2](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/03_ggplot2_kw_complete.qmd)-->
 
+* [In class live document](https://hackmd.io/KnbMJlFITJWMMQrDx7sisQ?view)
+
 
 ## Packages to install
 
