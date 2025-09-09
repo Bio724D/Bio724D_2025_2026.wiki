@@ -40,6 +40,8 @@ palmerpenguins dataset
 
 * Explore the [ggplot cheat sheet](https://github.com/rstudio/cheatsheets/blob/main/data-visualization.pdf) and [the Data to Viz](https://www.data-to-viz.com/) website
 
+* Explore the [R Color palette finder website](https://r-graph-gallery.com/color-palette-finder)
+
 
 
 ## Problem Set
