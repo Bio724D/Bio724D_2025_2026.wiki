@@ -12,7 +12,7 @@
 
 * [Quarto template for ggplot2 introduction](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/class_notes/03_ggplot_kw_template.qmd)
 
-   * [Filled out class notes on ggplot2](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/03_ggplot2_kw_complete.qmd)
+   * [Filled out class notes on ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/class_notes/03_ggplot2_kw_complete.qmd)
 
 * [In class live document](https://hackmd.io/@pmagwene/H1fd8eR9xl)
 
