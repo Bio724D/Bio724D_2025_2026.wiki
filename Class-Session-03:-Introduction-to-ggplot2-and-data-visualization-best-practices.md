@@ -6,7 +6,7 @@
 
 ## Slides and Class notes
 
-
+* [Slides: Problem Set 02 Discussion](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20250909_problemset_02_discussion.pdf)
 
 * [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/03_ggplot2_kw.pdf)
 
