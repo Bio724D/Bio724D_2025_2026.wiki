@@ -6,6 +6,8 @@
 
 ## Slides and Class notes
 
+* [Problem Set 03 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/problemset_discussions/20250916_problemset_03_discussion.pdf)
+
 
 * [Indexing and filtering slides](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/04_index%26filter.pdf)
 
