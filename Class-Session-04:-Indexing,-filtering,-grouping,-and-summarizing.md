@@ -18,6 +18,7 @@
 
   <!-- * [Quarto document for grouping and summarizing notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/04_grouping_summarizing/grouping_summarizing.qmd) -->
 
+* [Live Notes Document](https://hackmd.io/Z4gtK_j-Rt283QP30zyXDg?view)
 
 
 ## Packages to install
