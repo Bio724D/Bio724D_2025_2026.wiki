@@ -23,6 +23,8 @@
 * [Live Notes Document](https://hackmd.io/Z4gtK_j-Rt283QP30zyXDg?view)
 
 
+* [Data Lunch Slides - Kayla Wilhoit](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/20250917_Kayla_Wilhoit_data_lunch_presentation.pdf)
+
 ## Packages to install
 
 * broom -- a library for summarizing the output of statistical models. https://broom.tidymodels.org/index.html
