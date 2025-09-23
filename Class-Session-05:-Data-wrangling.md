@@ -17,6 +17,7 @@
    * [Quarto source: Data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/05_data_wrangling/05_data_wrangling_notes.qmd)
    * [Rendered document: Data wrangling, part I](https://bio724d.github.io/Bio724D_2025_2026/05_data_wrangling_notes.html)
    * [Quarto source: Data wrangling, part II, for merges and joins](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/05_data_wrangling/05_merge&join_template.qmd)
+   *[Filled out Quarto source: Data wrangling, part II, for merges and joins](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/05_data_wrangling/05_merge&join_complete.qmd)
 
 * [Live Notes Document](https://hackmd.io/2gYezJlRRU25ts8CIwHSIw?view)
 
