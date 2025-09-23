@@ -16,6 +16,9 @@
 
 ## Data and packages used in class
 
+* Weather data set
+  * [weatherAUS.csv] (https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/weatherAUS.csv)
+  * [weather_locations.csv] (https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/weather_locations.csv)
 
 * Small example data set
   * [small-messy-data.csv](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/small-messy-data.csv)
