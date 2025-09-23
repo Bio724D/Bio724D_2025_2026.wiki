@@ -1,8 +1,9 @@
 ## Learning goals
 
-* Understand what R factors are and why they're useful
-* Learn how to restructure data using pivoting
-* Learn about data structures appropriate for working with dates and times
+* Learn how to restructure data by renaming, dropping, and reorganizing columms
+* Learn how to reshape data frames and make data tidy
+* Learn how to combine data using merges and joins
+
 
 
 ## Slides class notes
@@ -16,6 +17,7 @@
    * [Quarto source: Data wrangling, part II, for merges and joins](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/05_data_wrangling/05_merge&join_complete.qmd)
 
 * [Live Notes Document](https://hackmd.io/2gYezJlRRU25ts8CIwHSIw?view)
+
 
 ## Data and packages used in class
 
