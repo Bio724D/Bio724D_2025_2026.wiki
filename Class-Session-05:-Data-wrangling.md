@@ -8,6 +8,8 @@
 
 ## Slides class notes
 
+* [Problem Set 04 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/problemset_discussions/20250923_problemset_04_discussion.pdf)
+
 * [Slides: Data wrangling](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/05_data-wrangling.pdf)
 * [Slides: Merges and Joins](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/05_merge&join.pdf)
 
