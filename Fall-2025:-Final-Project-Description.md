@@ -5,7 +5,7 @@
 * Proposal due date: November 4
 * Feedback to you by: November 10
 * Project workshop / troubleshooting: Nov 20
-* Project due date: December 1
+* Project due date: December 5
 
 
 **Proposal goal:** Find a figure from the primary literature that you will recreate in R using ggplot or its extensions. Describe how you will go from data to figure.
