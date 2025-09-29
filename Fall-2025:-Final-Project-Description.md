@@ -4,7 +4,7 @@
 
 * Proposal due date: November 4
 * Feedback to you by: November 10
-* Project workshop / troubleshooting: Nov 21
+* Project workshop / troubleshooting: Nov 20
 * Project due date: December 1
 
 
