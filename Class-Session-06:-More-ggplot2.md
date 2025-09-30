@@ -7,7 +7,7 @@
 ## Slides and class notes
 
 * [Slides: good and bad data visualization](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/06_dataviz_hist&bad.pdf)
-* [Notes: More ggplot2](https://bio724d.github.io/Bio724D_2025_2026/06_more_ggplot2.html)
+* [Notes: More ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/06_more_ggplot2_kw_template.qmd)
 
 
 ## Data and packages used in class
@@ -21,7 +21,9 @@
 
 * ggmagnify -- magnified insets; https://github.com/hughjonesd/ggmagnify
     -- see also https://ggforce.data-imaginist.com/ for a facet style "zoom"
-
+* plotly -- interactive plots
+* ggtree and ape -- tree building
+* gt -- publication-ready tables
 
 ### Data
 
