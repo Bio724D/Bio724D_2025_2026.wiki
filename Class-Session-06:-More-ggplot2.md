@@ -8,6 +8,7 @@
 
 * [Slides: good and bad data visualization](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/06_dataviz_hist&bad.pdf)
 * [Notes: More ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/06_more_ggplot2_kw_template.qmd)
+* [Live notes](https://hackmd.io/@pmagwene/rykbUsF3xe)
 
 
 ## Data and packages used in class
