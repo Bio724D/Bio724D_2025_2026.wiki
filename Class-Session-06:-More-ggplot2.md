@@ -6,7 +6,7 @@
 
 ## Slides and class notes
 
-* [Slides: bad graphs](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/06_bad_graphs.pdf)
+* [Slides: good and bad data visualization](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/06_dataviz_hist&bad.pdf)
 * [Notes: More ggplot2](https://bio724d.github.io/Bio724D_2025_2026/06_more_ggplot2.html)
 
 
