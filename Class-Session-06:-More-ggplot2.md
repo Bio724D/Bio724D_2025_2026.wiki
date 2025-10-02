@@ -11,7 +11,7 @@
 * [Notes: More ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/06_more_ggplot2_kw_template.qmd)
 
     * [Filled out notes: More ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/06_more_ggplot2_kw_complete.qmd)
-    * [Rendered filled out notes: More ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/06_more_ggplot2_kw_complete.html)
+    * [Rendered filled out notes: More ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/06_more_ggplot2_kw_complete.html)
 
 * [Live notes](https://hackmd.io/@pmagwene/rykbUsF3xe)
 
