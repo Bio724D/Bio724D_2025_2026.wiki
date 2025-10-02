@@ -16,8 +16,10 @@
 * [Live notes](https://hackmd.io/@pmagwene/rykbUsF3xe)
 
 
+
 ## Data and packages used in class
 
+* [Gallery of ggplot2 extensions](https://exts.ggplot2.tidyverse.org/gallery/)
 
 ### Packages
 
