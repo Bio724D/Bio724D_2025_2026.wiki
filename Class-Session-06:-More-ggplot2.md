@@ -6,6 +6,8 @@
 
 ## Slides and class notes
 
+* [Problem Set 05 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20250930_problemset_05_discussion.pdf)
+
 * [Slides: good and bad data visualization](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/06_dataviz_hist&bad.pdf)
 
 * [Notes: More ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/06_more_ggplot2_kw_template.qmd)
