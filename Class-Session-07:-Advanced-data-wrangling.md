@@ -8,7 +8,7 @@
 
 * [Notes: Data wrangling challenge](https://bio724d.github.io/Bio724D_2025_2026/07_advanced_data_wrangling.html)
 
-<--  * [Annotated notes on the data wrangling challenge](https://bio724d.github.io/Bio724D_2025_2026/07_advanced_data_wrangling_annotated.html) -->
+<!--  * [Annotated notes on the data wrangling challenge](https://bio724d.github.io/Bio724D_2025_2026/07_advanced_data_wrangling_annotated.html) -->
  
 ## Data
 
