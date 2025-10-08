@@ -6,6 +6,8 @@
 
 ## Slides and class notes
 
+* [Problem Set 06 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251007_problemset_06_discussion.pdf)
+
 * [Notes: Data wrangling challenge](https://bio724d.github.io/Bio724D_2025_2026/07_advanced_data_wrangling_template.html)
 
 * [Annotated notes on the data wrangling challenge](https://bio724d.github.io/Bio724D_2025_2026/07_advanced_data_wrangling_annotated.html)
