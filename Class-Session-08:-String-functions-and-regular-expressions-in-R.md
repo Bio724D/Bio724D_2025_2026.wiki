@@ -14,6 +14,8 @@
 
 * [stringr cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/strings.pdf)
 
+* [Live Class Notes](https://hackmd.io/6O-9I4meTXuCaGNTLFK4tA)
+
 ## Data
 
 * [cat_in_hat_excerpt.txt](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/cat_in_hat_excerpt.txt)
