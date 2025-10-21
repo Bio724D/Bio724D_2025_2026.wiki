@@ -10,7 +10,7 @@
 
 * [String basics](https://bio724d.github.io/Bio724D_2025_2026/08_string_basics.html)
 
-* [Regex basics -- completed version](https://bio724d.github.io/Bio724D_2025_2026/regex_complete.html)
+* [Regex basics notebook](https://bio724d.github.io/Bio724D_2025_2026/08_regex.qmd)
 
 * [stringr cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/strings.pdf)
 
