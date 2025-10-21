@@ -7,12 +7,14 @@
 
 
 ## Slides and class notes
+* [Problem Set 07 Discussion](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251021_problemset_07_discussion.pdf)
 
 * [String basics](https://bio724d.github.io/Bio724D_2025_2026/08_string_basics.html)
 
 * [Regex basics notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/08_string_basics/08_regex.qmd)
 
 * [stringr cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/strings.pdf)
+
 
 * [Live Class Notes](https://hackmd.io/6O-9I4meTXuCaGNTLFK4tA)
 
