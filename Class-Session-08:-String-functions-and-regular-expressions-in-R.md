@@ -13,6 +13,8 @@
 
 * [Regex basics notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/08_string_basics/08_regex.qmd)
 
+* [Regex basics completed notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/08_string_basics/08_regex_complete.qmd)
+
 * [stringr cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/strings.pdf)
 
 
