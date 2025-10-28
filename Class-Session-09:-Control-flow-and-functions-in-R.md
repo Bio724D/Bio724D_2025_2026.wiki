@@ -8,7 +8,7 @@
 
 ## Slides and class notes
 
-* [Control flow and functions, notebook](https://bio724d.github.io/Bio724D_2025_2026/flow&funcs.qmd)
+* [Control flow and functions, notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/09_controlflow_functions/flow%26funcs.qmd)
 
 * [Control flow and functions, example application](https://bio724d.github.io/Bio724D_2025_2026/09_application_of_controlflow_and_functions.html)
 
