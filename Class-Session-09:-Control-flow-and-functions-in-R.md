@@ -20,7 +20,7 @@
 
 ## Data
 
-* [Jabberwocky](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/Lewis_Carroll-Jabberwocky.txt) -- A poem by Lewis Carroll.
+* [Jabberwocky](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/Lewis_Carroll_Jabberwocky.txt) -- A poem by Lewis Carroll.
 
 * [The Stranger](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/Gabriela-Mistral_The-Stranger.txt) -- A poem by Gabriela Mistral.
 
