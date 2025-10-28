@@ -12,7 +12,7 @@
 
 * [Live Notes](https://hackmd.io/UGFxVF_3ST6YBIt3Nhg28g)
 
-* [Control flow and functions, complete][flow&funcs_complete.qmd](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/09_controlflow_functions/flow%26funcs_complete.qmd)
+* [Control flow and functions, complete](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/09_controlflow_functions/flow%26funcs_complete.qmd)
 
 * [Control flow and functions, example application](https://bio724d.github.io/Bio724D_2025_2026/09_application_of_controlflow_and_functions.html)
 
