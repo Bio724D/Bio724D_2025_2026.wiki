@@ -7,6 +7,8 @@
 
 
 ## Slides and class notes
+* [Spencer Rhea - Data Lunch Slides](https://docs.google.com/presentation/d/1KHOcJwCwXMTw9FiZeastKzMY1lzXcpMrvXOrBT8-5Kk/edit?usp=sharing)
+
 * [Problem Set 07 Discussion](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251021_problemset_07_discussion.pdf)
 
 * [String basics](https://bio724d.github.io/Bio724D_2025_2026/08_string_basics.html)
