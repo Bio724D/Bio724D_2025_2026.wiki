@@ -35,5 +35,12 @@
   - Identify any particular challenges you anticipate in either the data preparation or the plotting
 
 
+### Example figures discussed in Data Lunch
+
+* Figure 1 from Tye, S.P., Fey, S.B., Gibert, J.P. et al. Predator mass mortality events restructure food webs through trophic decoupling. Nature 626, 335–340 (2024). https://doi.org/10.1038/s41586-023-06931-7.  
+
+* Figure 4 from Pastor MM, Darnell CL, Vreugdenhil A, Schmid AK. Rapid rewiring of an archaeal transcription factor function via flexible cis-trans interactions. Mol Biol Cell. 2025 Jul 1;36(7):ar86. doi: 10.1091/mbc.E24-11-0505. Epub 2025 May 21. PMID: 40397565; PMCID: PMC12260171.
+
+* Figure 1 from Taboada C, Delia J, Chen M, Ma C, Peng X, Zhu X, Jiang L, Vu T, Zhou Q, Yao J, O'Connell L, Johnsen S. Glassfrogs conceal blood in their liver to maintain transparency. Science. 2022 Dec 23;378(6626):1315-1320. doi: 10.1126/science.abl6620. Epub 2022 Dec 22. PMID: 36548427; PMCID: PMC9984244.
 
 
