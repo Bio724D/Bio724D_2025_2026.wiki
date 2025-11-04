@@ -8,7 +8,7 @@
 
 ## Slides and class notes
 
-* [Advanced control flow and functions, part 1](https://bio724d.github.io/Bio724D_2025_2026/10_adv_flo&func.html)
+* [Advanced control flow and functions, part 1](https://bio724d.github.io/Bio724D_2025_2026/10_adv_f&f_part_1.html)
 
 * [Advanced control flow and functions, part 2](https://bio724d.github.io/Bio724D_2025_2026/10_advanced_func_flow_part2.html)
 
