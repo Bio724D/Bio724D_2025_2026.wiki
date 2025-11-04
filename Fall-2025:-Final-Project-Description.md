@@ -34,6 +34,8 @@
   - Describe the key geoms your plot is likely to use
   - Identify any particular challenges you anticipate in either the data preparation or the plotting
 
+* Upload your written proposal document to your student GitHub repository.
+
 
 ### Example figures discussed in Data Lunch
 
