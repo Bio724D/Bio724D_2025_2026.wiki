@@ -8,6 +8,8 @@
 
 ## Slides and other materials
 
+* [Problem Set 10 Discussion](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251111_problemset_10_discussion.pdf)
+
 * [Live notes](https://hackmd.io/I3WZ7-CzQuCGKcT7Gachlw?view)
 
 * Date-Time
