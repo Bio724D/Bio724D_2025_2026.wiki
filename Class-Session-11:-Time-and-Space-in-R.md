@@ -9,9 +9,8 @@
 ## Slides and other materials
 
 * Date-Time
-    * [Slides: Date-Time](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_datetime.pdf)
-    * [Class Notes: Date-Time](https://bio724d.github.io/Bio724D_2025_2026/13_datetime_complete.html)
-       * [Quarto document for the Date-Tim class notes](https://bio724d.github.io/Bio724D_2025_2026/13_datetime_complete.qmd)
+    * [Slides: Date-Time](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/11_datetime.pdf)
+    * [Class Notes: Date-Time](https://bio724d.github.io/Bio724D_2025_2026/11_datetime_notebook.qmd)
 
 * Maps
     * [Slides: Maps](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_mapping.pdf)
