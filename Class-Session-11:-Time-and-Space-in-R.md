@@ -16,7 +16,7 @@
 * Maps
     * [Slides: Maps](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_mapping.pdf)
     * [Class Notes: Maps](https://bio724d.github.io/Bio724D_2025_2026/13_making_maps.html)
-        * [Quarto document for making maps in R](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/13_slides_mapplotting/map_plotting_notes.qmd)
+        * [Quarto document for making maps in R](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/13_slides_mapplotting/13_making_maps.qmd)
 
 
 ## Data used in notebooks
