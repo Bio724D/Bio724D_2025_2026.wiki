@@ -21,6 +21,8 @@
 
 ## Slides and other materials
 
+* [Live Notes](https://hackmd.io/WY0KfcPaRoa6FRo0alfqVw)
+
 * [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/12_sql_1.pdf)
 
 * [Quarto document for class: Introduction to SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_intro_notebook.qmd)
