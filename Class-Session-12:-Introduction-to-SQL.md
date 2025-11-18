@@ -24,8 +24,8 @@
 
 * [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/f1622ca39db45a79cb3f38240e3a5f6ab07095d0/slides/11_sql_1.pdf)
 
-* [Class Notes: Introduction to SQL](https://bio724d.github.io/Bio724D_2025_2026/11_SQL_01_complete.html)
-  * [Quarto document for the class notes above](https://bio724d.github.io/Bio724D_2025_2026/11_SQL_01_complete.qmd)
+* [Quarto document for class: Introduction to SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_intro_notebook.qmd)
+  * [Quarto document completed version](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_intro_complete.qmd)
 
 
 
