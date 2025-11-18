@@ -21,6 +21,8 @@
 
 ## Slides and other materials
 
+* [Discussion Slides - Final Semester Reminders](https://github.com/Bio724D/Bio724D_2025_2026/blob/raw/docs/problemset_discussions/20251118_Final_Class_Reminders.pdf)
+
 * [Live Notes](https://hackmd.io/WY0KfcPaRoa6FRo0alfqVw)
 
 * [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/12_sql_1.pdf)
