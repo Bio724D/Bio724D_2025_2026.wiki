@@ -38,12 +38,11 @@
 
 ## Readings and videos
 
-
+* [History of SQL](https://www.youtube.com/watch?v=xQ2Ln4ob7Y8)
 
 ## Problem Set
 
-* [Problem Set 12](https://bio724d.github.io/Bio724D_2025_2026/problem_set_12.html), **due 25 November 2024**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
+No problem set this week! Enjoy Thanksgiving break and finish up your projects.
 
 
 
