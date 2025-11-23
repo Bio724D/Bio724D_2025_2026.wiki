@@ -41,8 +41,8 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 * [[Class Session 10: Advanced control flow and functions in R]]
 * [[Class Session 11: Time and Space in R]] 
 * [[Class Session 12: Introduction to SQL]]
-<!-- 
 * [[Class Session 13: More SQL]] 
+<!-- 
 -->
 
 
