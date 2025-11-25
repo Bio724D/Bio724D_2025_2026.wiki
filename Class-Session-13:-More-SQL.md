@@ -31,7 +31,7 @@
 
 * Data used in notebook
    
-   * [birding.db](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/birding.db)
+   * [birding.db](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/birding.db)
    * [kayla's observations](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/kw_ebird_mod.csv)
    * [greg's observations](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/gw_observations.csv)
   
