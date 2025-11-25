@@ -33,7 +33,8 @@
   
 ## Readings and videos
 
-* [History of SQL](https://www.youtube.com/watch?v=xQ2Ln4ob7Y8)
+   * [History of SQL](https://www.youtube.com/watch?v=xQ2Ln4ob7Y8)
+   * [Why SQL won](https://www.youtube.com/watch?v=xQ2Ln4ob7Y8&t=4s)
 
 ## Problem Set
 
