@@ -52,6 +52,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 * [[Fall 2025: Final Project Description]] 
 
 
+<!-- 
 ### Spring 2025
 
 * [[Spring semester intro: Spring semester introduction, mechanics, Unix overview]]
@@ -78,5 +79,5 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 * [[Spring 2025: Final Project Description]]
   * [[Example final projects]] 
 
-<!-- 
+
 -->
