@@ -18,6 +18,8 @@
 
 ## Slides and other materials
 
+* [Live Notes](https://hackmd.io/Uicrmsq3RDCCTgPmosKu5w?view)
+
 * [Slides: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_sql_2.key)
 
 
