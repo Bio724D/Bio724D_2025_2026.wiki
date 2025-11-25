@@ -14,7 +14,7 @@
 
 ## Slides and other materials
 
-* [Slides: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/75b3004a68c41e06a1a0851ad451406ce8300b45/slides/12_sql_2.pdf)
+* [Slides: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_sql_2.key)
 
 
 * [Class Notebook: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_02_notebook.qmd)
@@ -23,16 +23,10 @@
 
 * Data used in notebook
    
-   * [birding.db](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/birding.db)
-   * [birding_2.db](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/birding_2.db)
-   * [s_observations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_observations.csv)
-   * [s_orders.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_orders.csv)
-   * [s_families.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_families.csv)
-   * [s_genera.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_genera.csv)
-   * [s_species.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_species.csv)
-   * [s_locations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_locations.csv)
-   * [s_trips.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/s_trips.csv)
-
+   * [birding.db](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/birding.db)
+   * [kayla's observations](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/kw_ebird_mod.csv)
+   * [greg's observations](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/gw_observations.csv)
+  
 ## Readings and videos
 
 * [History of SQL](https://www.youtube.com/watch?v=xQ2Ln4ob7Y8)
