@@ -44,5 +44,7 @@
 
 No problem set this week! Enjoy Thanksgiving break and finish up your projects.
 
+   * [updated birding.db](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/slides/birding.db)
+
 
 
