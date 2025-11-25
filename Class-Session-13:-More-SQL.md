@@ -18,7 +18,7 @@
 
 
 * [Class Notebook: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_02_notebook.qmd)
-  * [Complete Notebook][12_SQL_02_complete.qmd](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_02_complete.qmd)
+  * [Complete Notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_02_complete.qmd)
 
 
 * Data used in notebook
