@@ -2,13 +2,17 @@
 
 * Learn how to update a relational database:
   
+  * Create a data base
+  * Modify a database: add and remove rows, update specific values
+  * Impose column and foreign key constraints
   * Create views
-  * Adding and removing rows
-  * Updating values in specific columns of specific rows
+  * Use SQL and R together
 
 * Learn how constraints can be used to protect data integrity
   * Single table constraints
   * Multi-table constraints
+
+* Learn what database normalization is and why it is important
 
 
 
