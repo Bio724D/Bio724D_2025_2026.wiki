@@ -36,6 +36,8 @@
    * [greg's observations](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/gw_observations.csv)
 
 * [Countries shapefile ("Download Countries")](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
+
+* [newer birding.db for mapping](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/slides/birding.db)
   
 ## Readings and videos
 
