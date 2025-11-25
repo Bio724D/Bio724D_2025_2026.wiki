@@ -22,6 +22,8 @@
 
 * [Slides: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_sql_2.key)
 
+* [Problem Set 11 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251111_problemset_11_discussion.pdf)
+
 
 * [Class Notebook: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_02_notebook.qmd)
   * [Complete Notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_02_complete.qmd)
