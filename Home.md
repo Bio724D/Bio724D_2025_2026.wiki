@@ -1,4 +1,4 @@
-# Course website for Biology 724D: Foundations of Data Science for Biologists (2024-2026 AY)
+# Course website for Biology 724D: Foundations of Data Science for Biologists (2025-2026 AY)
 
 ## Course information
 
