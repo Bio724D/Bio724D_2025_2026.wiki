@@ -54,10 +54,10 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 
 ### Spring 2025
 
-* [[Spring semester intro: Spring semester introduction, mechanics, Unix overview]]
-<!-- 
+* [[Spring semester intro: Spring semester introduction, mechanics, Unix overview]] 
 * [[Class Session 14: Getting started with Unix]]
    * [Setting up Visual Studio Code to work with your Duke VM](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/practical-tutorials/remote-development-vscode.md)
+<!--
 * [[Class Session 15: Data wrangling with core Unix tools]]
 * [[Class Session 16: Regular expressions revisited, grep, and sed]]
    * [[Program and environment management using apt and conda]]
