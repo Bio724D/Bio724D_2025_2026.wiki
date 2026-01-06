@@ -8,7 +8,7 @@
 
 
 
-## Homework
+## Unix Setup (in-class)
 
 * Reserve a Linux VM on the Duke Virtual Computing Management website -- https://vcm.duke.edu/
 
