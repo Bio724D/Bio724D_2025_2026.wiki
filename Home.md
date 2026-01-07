@@ -54,7 +54,6 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 
 ### Spring 2025
 
-  * [[Lunch Session 14: Set up VMs, introduction to Unix]]
 * [[Spring semester intro: Spring semester introduction, mechanics, Unix overview]] 
 <!--
 * [[Class Session 14: Getting started with Unix]]
