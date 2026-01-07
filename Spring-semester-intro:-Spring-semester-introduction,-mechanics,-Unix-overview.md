@@ -19,8 +19,6 @@
 
   * Cyberduck -- an SFTP client. https://cyberduck.io/
 
-  * Visual Studio Code -- a programmer's text editor. https://code.visualstudio.com/
-
 
 
 ## Readings and videos
