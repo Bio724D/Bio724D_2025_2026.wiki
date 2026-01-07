@@ -1,9 +1,5 @@
 ## Learning goals
 
-* Learn how to login to a Duke managed virtual machine using SSH
-
-* Learn how to connect to your virtual machine using the Cyberduck SFTP client
-
 * Learn basic Unix commands for navigating and manipulating file systems
 
 * Learn key Unix commands for text manipulation
