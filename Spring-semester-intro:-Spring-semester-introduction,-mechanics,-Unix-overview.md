@@ -20,6 +20,11 @@
   * Cyberduck -- an SFTP client. https://cyberduck.io/
 
 
+* Practice data folder
+
+  * [example_directory.tar.gz](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/example_directory.tar.gz)
+
+
 
 ## Readings and videos
 
