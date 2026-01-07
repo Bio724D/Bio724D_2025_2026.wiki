@@ -54,6 +54,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 
 ### Spring 2025
 
+* [[Setting up virtual machines, introduction to Unix]]
 * [[Class Session 14: Getting started with Unix]]
 <!--
    * [Setting up Visual Studio Code to work with your Duke VM](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/practical-tutorials/remote-development-vscode.md)
