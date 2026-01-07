@@ -1,8 +1,8 @@
 ## Goals
 
-* Introductions
+* Overview of the Spring semester
 
-* Overview of what we're covering in the Spring semester
+* Set up your VMs
 
 * Why Unix?
 
