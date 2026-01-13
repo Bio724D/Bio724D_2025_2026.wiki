@@ -19,6 +19,7 @@
 
 * [example_directory.tar.gz](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/example_directory.tar.gz)
 
+* [slides for today's class](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/14_Unix_intro.pdf)   
 
 
 ## Readings and videos
