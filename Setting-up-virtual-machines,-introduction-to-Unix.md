@@ -24,6 +24,10 @@
 * [example_directory.tar.gz](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/example_directory.tar.gz)
 
 
+## Slides
+
+* [Why Unix?](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/14_whyUnix.pdf)
+
 
 
 ## Readings and videos
