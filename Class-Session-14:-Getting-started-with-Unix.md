@@ -17,7 +17,7 @@
 
 * [slides for today's class](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/14_Unix_intro.pdf)   
 
-
+* [Live Notes Document](https://hackmd.io/HxegqnZSSCyj7565cVv7qw?view)
 
 ## Data
 
