@@ -12,7 +12,7 @@
 * [Data transfer with Globus (tutorial)](https://github.com/magwenelab/CodeStarterKit/blob/main/globus.md)
 
 # Slides from lunch session
-
+* [Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/VS%20Code%20Data%20Lunch.pdf)
 
 
 
