@@ -11,6 +11,8 @@
 > * [Alternate tutorial from Duke](https://adhilton.pratt.duke.edu/ssh-key-pair-setup-upload)
 * [Data transfer with Globus (tutorial)](https://github.com/magwenelab/CodeStarterKit/blob/main/globus.md)
 
+# Slides from lunch session
+
 
 
 
