@@ -10,13 +10,13 @@
 
 ## Slides and other materials
 
-* [Unix data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/class_notes/unix_data_wrangling_partI.txt)
+<!-- * [Unix data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/class_notes/unix_data_wrangling_partI.txt)
 
    * [Filled out version of data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/class_notes/unix_data_wrangling_partI_filled.txt)
 
 * [Unix data wrangling, part II](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/class_notes/unix_data_wrangling_partII.txt)
 
-   * [Filled out version of data wrangling, part II](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/class_notes/unix_data_wrangling_partII_filled.txt)
+   * [Filled out version of data wrangling, part II](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/class_notes/unix_data_wrangling_partII_filled.txt) -->
 
 * [Unix cheatsheet, part II](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_cheatsheet_02.md)
 
@@ -45,7 +45,7 @@
 
 ## Problem Set
 
-* [Problem Set 15](https://bio724d.github.io/Bio724D_2025_2026/problem_set_15.html), **due 27 January 2025**
+* [Problem Set 15](https://bio724d.github.io/Bio724D_2025_2026/problem_set_15.html), **due 25 January 2026**
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 
 
