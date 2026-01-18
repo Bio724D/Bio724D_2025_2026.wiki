@@ -23,8 +23,16 @@
 ## Data
 
 * [IOC_14.2.csv](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/IOC_14.2.csv)
+   * International Ornithological Committee (IOC) list and taxonomy of recognized bird species
+   * Downloaded from: https://www.worldbirdnames.org/new/ioc-lists/master-list-2/
+   * Downloaded on: 2025-01-21
+   * File: IOC_Names_File_Plus-14.2.xlsx
+   * Exported to csv and saved as: IOC_14.2.csv
 
-* [saccharomyces_cerevisiae_R64-5-1_20240529.gff.gz](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/saccharomyces_cerevisiae_R64-5-1_20240529.gff.gz) -- The current release of the reference budding yeast (Saccharomyces cerevisiae) genome annotation in GFF format from [SGD](https://yeastgenome.org/).
+
+
+* [saccharomyces_cerevisiae_R64-5-1_20240529.gff.gz](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/saccharomyces_cerevisiae_R64-5-1_20240529.gff.gz) 
+   * The current release of the reference budding yeast (Saccharomyces cerevisiae) genome annotation in GFF format from [SGD](https://yeastgenome.org/).
 
    * [GFF3 format specification](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
 
