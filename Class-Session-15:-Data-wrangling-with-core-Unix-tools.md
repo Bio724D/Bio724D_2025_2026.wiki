@@ -56,6 +56,6 @@
 ## Problem Set
 
 * [Problem Set 15](https://bio724d.github.io/Bio724D_2025_2026/problem_set_15.html), **due 25 January 2026**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template_Unix.qmd).
 
 
