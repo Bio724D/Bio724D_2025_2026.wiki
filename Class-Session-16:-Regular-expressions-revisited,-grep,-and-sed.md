@@ -7,6 +7,7 @@
 * If time allows, we'll also start diving into Awk
 
 ## Slides and other materials
+* [Live Notes](https://hackmd.io/HMAx0zuqT3KzxUTD0GGroQ?view)
 
 * [Unix cheatsheet, part III](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_cheatsheet_03.md)
 
