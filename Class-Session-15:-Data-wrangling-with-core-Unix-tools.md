@@ -22,6 +22,8 @@
 
 * [Live Notes](https://hackmd.io/-IZnmoWRRhu8_tVmn2YVrg?view)
 
+* [Filled out notes](https://hackmd.io/USvPTyVWQFyn7GNEaHrnhw?view)
+
 ## Data
 
 * [IOC_14.2.csv](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/IOC_14.2.csv)
