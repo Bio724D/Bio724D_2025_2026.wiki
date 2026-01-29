@@ -59,8 +59,8 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
    * [Lunch Session 15: Interacting with your VM through VS Code](https://github.com/Bio724D/Bio724D_2025_2026/wiki/Lunch-Session-15:-Set-up-VS-Code-for-Unix)
 * [[Class Session 15: Data wrangling with core Unix tools]]
 * [[Class Session 16: Regular expressions revisited, grep, and sed]]
+   * [Lunch Session 17: Program and environment management using apt and conda](https://github.com/Bio724D/Bio724D_2025_2026/wiki/Lunch-Session-17:-Program-and-environment-management-using-apt-and-conda)
 <!--
-   * [[Program and environment management using apt and conda]]
 * [[Class Session 17: Awk]]
 * [[Class Session 18: Bash scripting]]
 * [[Class Session 19: Integrating tools and building pipelines]]
