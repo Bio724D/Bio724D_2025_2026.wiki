@@ -7,6 +7,8 @@
 
 * [Slides: Awk](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/17_UX_awk.pdf)
 
+* [Live Notes](https://hackmd.io/9tdT03A1R8W2yl7Bra63jA)
+
 * [Data: alignment in FASTA format](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/clustalo-I20251231-210245-0638-81893243-p1m.fa)
 
 * [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_kernighan_awk_overview.txt)
