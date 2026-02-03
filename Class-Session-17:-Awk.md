@@ -5,7 +5,7 @@
 
 ## Slides and other materials
 
-* [Slides: Awk](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/awk/slides-regex-grep-awk.pdf)
+* [Slides: Awk](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/17_UX_awk.pdf)
 
 * [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_kernighan_awk_overview.txt)
 
