@@ -10,6 +10,8 @@
 
 * [.csv file with links](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/genomelist.csv)
 
+* [Live Notes](https://hackmd.io/tP5iwVM8R4eRKV2AkVXmkw?view)
+
 * RefSeq URLs for in class examples:
 
   * [S. cerevisiae GFF file](https://ftp.ncbi.nlm.nih.gov/genomes/refseq/fungi/Saccharomyces_cerevisiae/reference/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.gff.gz)
