@@ -41,7 +41,7 @@
 
 ## Problem Set
 
-* [Problem Set 19](https://bio724d.github.io/Bio724D_2025_2026/problem_set_19.html), **due 24 February 2025**
+* [Problem Set 19](https://bio724d.github.io/Bio724D_2025_2026/problem_set_19.html), **due 22 February 2026**
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
    * [example_images.zip](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/example_images.zip) for use with the problem set.
 
