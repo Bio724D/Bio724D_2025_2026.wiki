@@ -12,6 +12,8 @@
 * [Slides: Unix wrap up](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/19_Unix_wrapup.pdf)
 * [Unix Pipeline Building](https://bio724d.github.io/Bio724D_2025_2026/19_Unix_integration.html)
    
+* [Live Notes](https://hackmd.io/CNqGMPEtSd6D6FTGhRNseg?view)
+<!--
    * See also our lecture notes from the fall semester on [Building an R pipeline for text parsing](https://bio724d.github.io/Bio724D_2025_2026/09_application_of_controlflow_and_functions.html)
    * Simple pipeline implemented in class -- execute in the `genomic` conda environment after install seqkit, mafft, and FastTree (`conda install -c bioconda mafft seqkit fasttree`) 
      * [`conductor.sh`](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/code_examples/conductor.sh) -- test as `bash conductor.sh Crtyp_gene_species_id_list.csv` (see data file below)
@@ -19,7 +21,7 @@
      * [`combine_sequences.sh`](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/code_examples/combine_sequences.sh)
      * [`align_sequences.sh`](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/code_examples/align_sequences.sh)
      * [`build_trees.sh`](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/code_examples/build_trees.sh)
-
+-->
 
 ## Data for examples
 
