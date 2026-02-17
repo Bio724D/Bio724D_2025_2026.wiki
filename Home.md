@@ -62,8 +62,8 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
    * [Lunch Session 17: Program and environment management using apt and conda](https://github.com/Bio724D/Bio724D_2025_2026/wiki/Lunch-Session-17:-Program-and-environment-management-using-apt-and-conda)
 * [[Class Session 17: Awk]]
 * [[Class Session 18: Bash scripting]]
-<!--
 * [[Class Session 19: Integrating tools and building pipelines]]
+<!--
 * [[Class Session 20: Introduction to Python]]
    * [[Pre-class: Install Anaconda]]
 * [[Class Session 21: Python data types and data structures]]
