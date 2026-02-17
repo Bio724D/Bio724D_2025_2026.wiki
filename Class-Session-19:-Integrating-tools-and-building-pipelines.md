@@ -29,6 +29,7 @@
      * [Cryptococcus deneoformans JEC21 Annotated Proteins](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/FungiDB-68_CneoformansJEC21_AnnotatedProteins.fasta)
      * [Cryptococcus gattii WM276 Annotated Proteins](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/FungiDB-68_CgattiiWM276_AnnotatedProteins.fasta)
 
+* [TreeViewer site for visualizing gene tree](https://etetoolkit.org/treeview/)
 
 ## Readings and videos
 
