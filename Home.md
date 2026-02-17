@@ -74,10 +74,10 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 * [[Class Session 26: Integrating Python, R, and Unix]]
 
 
--->
+
 #### Final Project: Spring 2026
 * [[Spring 2026: Final Project Description]]
   * [[Example final projects]] 
-
+-->
 
 
