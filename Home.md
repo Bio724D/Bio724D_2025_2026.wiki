@@ -52,7 +52,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 * [[Fall 2025: Final Project Description]] 
 
 
-### Spring 2025
+### Spring 2026
 
 * [[Setting up virtual machines, introduction to Unix]]
 * [[Class Session 14: Getting started with Unix]]
