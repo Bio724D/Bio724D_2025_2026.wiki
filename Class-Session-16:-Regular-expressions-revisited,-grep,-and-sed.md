@@ -9,6 +9,8 @@
 ## Slides and other materials
 * [Live Notes](https://hackmd.io/HMAx0zuqT3KzxUTD0GGroQ?view)
 
+* [Problem Set 15 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20260127_problemset_15.pdf)
+
 * [Unix cheatsheet, part III](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_cheatsheet_03.md)
 
 * [Regex review and encodings](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/16_Unix_text.pdf)
