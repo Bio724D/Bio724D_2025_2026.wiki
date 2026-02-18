@@ -9,6 +9,8 @@
 
 * [Live Notes](https://hackmd.io/9tdT03A1R8W2yl7Bra63jA)
 
+* [Problem Set 16 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20260203_problemset_16.pdf)
+
 * [Data: alignment in FASTA format](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/clustalo-I20251231-210245-0638-81893243-p1m.fa)
 
 * [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/unix_kernighan_awk_overview.txt)
