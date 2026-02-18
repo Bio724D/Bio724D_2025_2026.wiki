@@ -63,6 +63,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 * [[Class Session 17: Awk]]
 * [[Class Session 18: Bash scripting]]
 * [[Class Session 19: Integrating tools and building pipelines]]
+  * [[Lunch Session 20: Using the DCC]]
 <!--
 * [[Class Session 20: Introduction to Python]]
    * [[Pre-class: Install Anaconda]]
