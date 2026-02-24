@@ -6,6 +6,7 @@
 * Understand how to execute Python code in Jupyter notebooks
 
 ## Slides and other materials
+* [Problem Set 19 Discussion + Reminders Slide](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20260224_problemset_19.pdf)
 
 * [Slides: Introduction to Python](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/20_py_intro.pdf)
 * Example Python notebooks
