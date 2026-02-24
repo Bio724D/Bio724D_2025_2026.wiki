@@ -9,6 +9,7 @@
 * [Problem Set 19 Discussion + Reminders Slide](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20260224_problemset_19.pdf)
 
 * [Slides: Introduction to Python](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/20_py_intro.pdf)
+* [Live Notes](https://hackmd.io/T3cefCDeSoi1jBioABlTHA?view)
 * Example Python notebooks
   * [Class 20 Intro to Python notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/20_py_intro.ipynb)
   * [Boolean network modeling in Python](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/boolean_networks_example.ipynb)
