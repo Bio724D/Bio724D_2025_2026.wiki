@@ -7,7 +7,7 @@
 
 ## Slides and other materials
 
-* [Slides: Python control flow](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/22_Py_flow%26fns.pdf)
+* [Slides: Python control flow](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/22_py_flow%26fns.pdf)
 * [Class 22: Flow and Funcs Practice Notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/22_py_FF.ipynb)
    * [Class 22: Flow and Funcs Notebook Complete](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/22_py_FF_complete.ipynb)
    * Data for above
