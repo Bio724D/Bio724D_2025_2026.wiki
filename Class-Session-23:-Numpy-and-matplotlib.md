@@ -7,18 +7,21 @@
 
 ## Slides and other materials
 
-* [Notebook for NumPy practice](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/23_py_numpy_practice.ipynb)
+* [Slides for NumPy](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/23_py_NumPy.pdf)
+* [Notebook for NumPy practice](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/23_py_numpy.ipynb)
 * [Completed notebook for NumPy](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/23_py_numpy_complete.ipynb)
-* [Working with image data in Python](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/image_analysis_example.ipynb)
-
+* [Notebook for image manipulation practice](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/23_image_analysis.ipynb)
+* [Completed notebook for image manipulation](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/23_image_analysis_complete.ipynb)
 
 ## Data and packages used in examples
 
 * Packages
   * [scikit-image](https://scikit-image.org/)
 
-* Images
+* Data
+  * [tiny text file](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/small.txt)
 
+* Images
   * [chesterdog.jpg](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/chesterdog.jpg) -- a good boy.
   * [yeast_colonies.jpg](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/yeast_colonies.jpg) -- scanned images of yeast colonies.
   * [example-easy-plate.jpg](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/example-easy-plate.jpg) -- a scanned images of yeast colonies in a 12 x 8 grid. Well behaved colony images, easy to segment.
