@@ -1,20 +1,24 @@
 ## Learning goals
 
 * Learn the basics of working with DataFrames in Pandas
-
+* Apply DataFrames to an image analysis problem
 
 
 
 ## Slides and other materials
 
-* [Updated! Notebook for Pandas practice](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/24_py_pandas_complete_2.ipynb)
+* [Slides for pandas](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/24_py_pandas.pdf)
+* [Notebook for Pandas practice](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/24_py_pandas_practice.ipynb)
+* [Completed notebook for Pandas](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/24_py_pandas_complete.ipynb)
 * [Pandas example application: Image analysis](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/pandas_image_analysis-titancell.ipynb)
-
+* [Image analysis completed](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/python_notebooks/pandas_image_analysis-titancell_complete.ipynb)
 
 
 ## Data and packages used in examples
 
 * [countries.csv](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/countries.csv)
+* [fungal_mycorrizal_tropical.tsv](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/fungal_mycorrhizal_tropical.tsv)
+* [usgs_streamgauges_az_20230517.csv](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/usgs_streamgauges_az_20230517.csv)
 * [titan_cell_expt_images.zip](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/titan_cell_expt_images.zip)
 * Packages
   * [scikit-image](https://scikit-image.org/)
