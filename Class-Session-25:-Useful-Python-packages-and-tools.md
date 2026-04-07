@@ -21,6 +21,7 @@
 * [Slides: Paul's Python Favorites](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/paul-favorite-python-packages.pdf)
 -->
 * [Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/25_KW_Useful_Python_Libraries.pdf)
+* [Biopython example script](https://github.com/Bio724D/Bio724D_2025_2026/blob/raw/docs/biopython.ipynb)
 
 ## Data used in examples
 <!-- 
