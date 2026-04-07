@@ -70,8 +70,8 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/bio724
 * [[Class Session 22: Python control flow]]
 * [[Class Session 23: Numpy and matplotlib]]
 * [[Class Session 24: Pandas]]
-<!--
 * [[Class Session 25: Useful Python packages and tools]]
+<!--
 * [[Class Session 26: Integrating Python, R, and Unix]]
 
 
