@@ -13,10 +13,10 @@
 
 
 ## Slides and other materials
-* [Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/25_KW_Useful_Python_Libraries.pdf)
+* [Slides](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/25_py_packages_II.pdf)
 
 ## Data used in examples
-* [newick_example.nw](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/newick_example.nw)
+* [newick_example.nw](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/data/aves_orders.nw)
 
 
 ## Problem Set
